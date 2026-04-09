@@ -1,0 +1,29 @@
+## Active local SSH connector configuration for a new robot.
+## The onboarding flow writes the host key and your initial authorized key here.
+ProtocolConfig:
+  ListenHost: {{ env "GOPHER_SSH_HOST" | default "localhost" }}
+  ListenPort: {{ env "GOPHER_SSH_PORT" | default "4221" }}
+  DefaultChannel: general
+  Channels: [ "general", "random", "bishop-jobs" ]
+  HostKey: {{ decrypt "gKZrc44Gu/BPPIlbO6iGNvdBhwO2+rw20SY7VvcLqp6sS5KoHFUmcCT4SE6LyNUcNpoMfyp4C+TJI93MZ41bVYQg9Zz5vG2ODLXJywRwPkBjhZYm3pRriXGV/yFno9XowbxoWYWeU0kBsNdz3UExhnKYSXGPlyqod8uc03TQ/ENHCfH02khBzRQ3fpwf46E18l1gl8HI" }}
+  Color: true
+  ColorScheme:
+    prompt: 39
+    timestamp: 244
+    bot: 81
+    user: 114
+    system: 220
+    info: 45
+    warning: 214
+    error: 196
+    private: 129
+    inlinecode: 210
+    codeblock: 48
+  UserKeys:
+  - UserName: "parsley"
+    PublicKeys:
+    - "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIDWdY4CA1GVkyqeOxOvmop1EA5R37dpnENlIQjyIaY2W david@penguin"
+  # - UserName: johndoe
+  #   PublicKeys:
+  #   - "ssh-ed25519 AAAA...firstkey"
+  #   - "ssh-ed25519 AAAA...secondkey"
