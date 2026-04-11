@@ -1,5 +1,5 @@
 ## Development defaults for new robots.
 PrimaryProtocol: ssh
 DefaultProtocol: ssh
-Brain: file
+Brain: firestore
 LogDest: stdout
