@@ -13,7 +13,7 @@ ProtocolConfig:
   # When true, the connector creates and maintains per-space Google Workspace
   # Events subscriptions so it can receive ambient message traffic in spaces
   # where the app has been added. Requires admin-approved chat.app.* scopes.
-  AmbientMessages: false
+  AmbientMessages: true
   ThreadResponses: false
   # Set this to the slash command name configured in the Google Chat API,
   # without or with the leading slash. It is used for hidden-command help and

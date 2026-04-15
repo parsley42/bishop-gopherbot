@@ -2,6 +2,5 @@
 PrimaryProtocol: ssh
 SecondaryProtocols: [ "googlechat" ]
 DefaultProtocol: ssh
-#Brain: firestore
-Brain: mem
+Brain: firestore
 LogDest: stdout
